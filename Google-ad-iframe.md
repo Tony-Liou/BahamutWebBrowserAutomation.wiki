@@ -14,6 +14,34 @@
       </div>
     </div>
   </div>
+  <div class="videoAdUiCtaLayer" style="display: none;"></div>
+  <div class="rewardDialogueWrapper " style="display: none;">
+    <div class="rewardConfirmationDialogue">
+      <div class="rewardConfirmationTitle">要略過影片嗎？</div>
+      <div class="rewardConfirmationMessage">您將無法獲得獎勵。</div>
+      <div class="rewardConfirmationButtons">
+        <div class="rewardCloseButton">略過</div>
+        <div class="rewardResumebutton">繼續</div>
+      </div>
+    </div>
+  </div>
+  <div class="rewardedAdUiBottomBar">
+    <div class="rewardedAdUiProgressBar" dir="ltr">
+      <div class="rewardedAdUiPoint"></div>
+      <div class="rewardedAdUiProgress"></div>
+    </div>
+  </div>
+  <div class="rewardDialogueWrapper " style="">
+    <div class="rewardConfirmationDialogue">
+      <div class="rewardConfirmationTitle">影片將有聲播放。</div>
+      <div class="rewardConfirmationMessage">確定要繼續嗎？</div>
+      <div class="rewardConfirmationButtons">
+        <div class="rewardCloseButton">取消</div>
+        <div class="rewardResumebutton">繼續</div>
+      </div>
+    </div>
+  </div>
+</div>
 ```
 
 ## 影片盒子 Video box
